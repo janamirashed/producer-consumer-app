@@ -29,9 +29,7 @@ Users build custom processing pipelines by placing queues and machines on an int
 
 ## Demo
 
-<p align="center">
-  <video src="assets/demo.mp4" poster="assets/screenshots/02-Running-Simulation.png" controls width="100%"></video>
-</p>
+https://github.com/user-attachments/assets/477bdb47-a7ee-43f5-88ba-9fa933a04d57
 
 <p align="center">
   <sub>Full recording: <a href="assets/demo.mp4">assets/demo.mp4</a> &nbsp;·&nbsp; Screenshots: <a href="assets/screenshots">assets/screenshots/</a> &nbsp;·&nbsp; Report: <a href="Report.pdf">Report.pdf</a></sub>
